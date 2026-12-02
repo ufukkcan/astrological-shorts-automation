@@ -3,7 +3,7 @@
   "trigger_date": "2026-11-30",
   "message_id": 200,
   "created_at": "2026-11-30T15:17:02.733308+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "Last Quarter Moon in Virgo + Mars conjunct Moon",
@@ -135,5 +135,46 @@
         "abstract light waves"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "Last Quarter Moon in Virgo + Mars conjunct Moon",
+    "teaser": "The Moon and Mars are sitting on top of each other right now — and if you're a Virgo, Sagittarius, Gemini, or Pisces, you're feeling it in a very specific way.",
+    "video_title": "Last Quarter Moon in Virgo — Mars Is Right There Too",
+    "video_description": "The Last Quarter Moon in Virgo is exact while Mars sits at 1.8° Virgo — nearly conjunct. This is a release point with an edge. Mutable signs feel this most.",
+    "tags": [
+      "lastquartermoon",
+      "mooninvirgo",
+      "marsvirgo",
+      "virgoastrology",
+      "mutablesigns",
+      "moonmars",
+      "lunarphases",
+      "shorts",
+      "viral",
+      "astrology"
+    ],
+    "script": "Mars and the Moon are in the exact same degree of Virgo right now — and that combination doesn't let you rest quietly. In astrology, the Last Quarter Moon is already a release point, a moment to cut what isn't working. Add Mars at 1.8° Virgo right beside it, and that release has teeth. Virgo, Gemini, Sagittarius, Pisces — you're being pushed to act, not just reflect. What are you finally willing to let go of?",
+    "visual_keywords": [
+      "full moon night sky",
+      "night stars clouds",
+      "galaxy space",
+      "woman looking moon",
+      "dark forest moon"
+    ]
+  },
+  "hashtag_options": [
+    "lastquartermoon",
+    "mooninvirgo",
+    "marsvirgo",
+    "virgoastrology",
+    "mutablesigns",
+    "moonmars",
+    "lunarphases",
+    "shorts",
+    "viral",
+    "astrology"
+  ],
+  "hashtag_message_id": 201,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-02T00:29:10.490048+00:00"
 }
